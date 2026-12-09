@@ -1,0 +1,22 @@
+{
+  "concept": "nhl_goal_radar",
+  "title": "NHL Goal Radar",
+  "week": {
+    "label": "2026-12-09",
+    "slate_date": "2026-12-09",
+    "generated_at_et": "2026-12-09T15:02:17-05:00"
+  },
+  "method": {
+    "chance_to_score": "1 - exp(-lambda); lambda = goals/game and shots/game x shrunk shooting%, recency-blended, x opponent goals-allowed factor",
+    "implied_probability": "best price, American odds -> probability; one-way market, margin NOT removed",
+    "note": "Model estimate, not a guarantee."
+  },
+  "categories": [
+    {
+      "key": "goal_radar",
+      "label": "NHL Goal Radar",
+      "picks_shown": 0,
+      "picks": []
+    }
+  ]
+}
