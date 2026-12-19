@@ -4,7 +4,7 @@
   "week": {
     "label": "2026-12-19",
     "slate_date": "2026-12-19",
-    "generated_at_et": "2026-12-19T13:59:36-05:00"
+    "generated_at_et": "2026-12-19T16:34:42-05:00"
   },
   "method": {
     "hit": "stat >= floor(line)+1 in a game",
@@ -67,7 +67,7 @@
           "position": "D",
           "odds": -230,
           "odds_display": "-230",
-          "sportsbook": "Caesars",
+          "sportsbook": "Fanatics",
           "on_graphic": true
         },
         {
@@ -365,9 +365,9 @@
             2
           ],
           "position": "D",
-          "odds": 110,
-          "odds_display": "+110",
-          "sportsbook": "DraftKings",
+          "odds": 130,
+          "odds_display": "+130",
+          "sportsbook": "Fanatics",
           "on_graphic": true
         },
         {
@@ -415,9 +415,9 @@
             6
           ],
           "position": "C",
-          "odds": -148,
-          "odds_display": "-148",
-          "sportsbook": "FanDuel",
+          "odds": -160,
+          "odds_display": "-160",
+          "sportsbook": "DraftKings",
           "on_graphic": true
         },
         {
@@ -465,8 +465,8 @@
             2
           ],
           "position": "D",
-          "odds": -130,
-          "odds_display": "-130",
+          "odds": -128,
+          "odds_display": "-128",
           "sportsbook": "FanDuel",
           "on_graphic": true
         }
