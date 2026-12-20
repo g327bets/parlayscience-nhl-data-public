@@ -4,7 +4,7 @@
   "week": {
     "label": "2026-12-20",
     "slate_date": "2026-12-20",
-    "generated_at_et": "2026-12-20T14:00:25-05:00"
+    "generated_at_et": "2026-12-20T15:18:23-05:00"
   },
   "method": {
     "hit": "stat >= floor(line)+1 in a game",
@@ -221,56 +221,6 @@
           "on_graphic": true
         },
         {
-          "player_id": "8482659",
-          "player_name": "Josh Doan",
-          "first_name": "JOSH",
-          "last_name": "DOAN",
-          "headshot_url": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8482659.png",
-          "team": "BUF",
-          "opponent": "vs LAK",
-          "kickoff": "2026-12-20T23:00:00.000Z",
-          "stat": "shots",
-          "prop_label": "SHOTS",
-          "line": 1.5,
-          "label_threshold": 2,
-          "line_display": "2+",
-          "side": "over",
-          "hits": 9,
-          "of": 10,
-          "hit_display": "9/10",
-          "streak": 6,
-          "last5_hits": 5,
-          "last10_hits": 9,
-          "season_hits": 20,
-          "season_games": 35,
-          "vs_opponent": "2/3",
-          "avg_last10": 3.1,
-          "last5_values": [
-            2,
-            2,
-            2,
-            6,
-            6
-          ],
-          "last10_values": [
-            2,
-            5,
-            2,
-            0,
-            4,
-            2,
-            2,
-            2,
-            6,
-            6
-          ],
-          "position": "R",
-          "odds": -250,
-          "odds_display": "-250",
-          "sportsbook": "BetMGM",
-          "on_graphic": true
-        },
-        {
           "player_id": "8478010",
           "player_name": "Brayden Point",
           "first_name": "BRAYDEN",
@@ -315,9 +265,9 @@
             2
           ],
           "position": "C",
-          "odds": -185,
-          "odds_display": "-185",
-          "sportsbook": "Hard Rock",
+          "odds": -180,
+          "odds_display": "-180",
+          "sportsbook": "Fanatics",
           "on_graphic": true
         },
         {
@@ -415,9 +365,9 @@
             3
           ],
           "position": "R",
-          "odds": -134,
-          "odds_display": "-134",
-          "sportsbook": "Caesars",
+          "odds": -130,
+          "odds_display": "-130",
+          "sportsbook": "Fanatics",
           "on_graphic": true
         },
         {
@@ -468,6 +418,56 @@
           "odds": -155,
           "odds_display": "-155",
           "sportsbook": "BetMGM",
+          "on_graphic": true
+        },
+        {
+          "player_id": "8476459",
+          "player_name": "Mika Zibanejad",
+          "first_name": "MIKA",
+          "last_name": "ZIBANEJAD",
+          "headshot_url": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8476459.png",
+          "team": "NYR",
+          "opponent": "@ NYI",
+          "kickoff": "2026-12-21T00:00:00.000Z",
+          "stat": "points",
+          "prop_label": "POINT",
+          "line": 0.5,
+          "label_threshold": 1,
+          "line_display": "1+",
+          "side": "over",
+          "hits": 9,
+          "of": 11,
+          "hit_display": "9/11",
+          "streak": 8,
+          "last5_hits": 5,
+          "last10_hits": 8,
+          "season_hits": 23,
+          "season_games": 35,
+          "vs_opponent": "3/5",
+          "avg_last10": 1.1,
+          "last5_values": [
+            1,
+            1,
+            2,
+            1,
+            1
+          ],
+          "last10_values": [
+            0,
+            0,
+            3,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1
+          ],
+          "position": "C",
+          "odds": -135,
+          "odds_display": "-135",
+          "sportsbook": "DraftKings",
           "on_graphic": true
         }
       ]
