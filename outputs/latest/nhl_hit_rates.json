@@ -4,7 +4,7 @@
   "week": {
     "label": "2026-12-20",
     "slate_date": "2026-12-20",
-    "generated_at_et": "2026-12-20T13:20:40-05:00"
+    "generated_at_et": "2026-12-20T14:00:25-05:00"
   },
   "method": {
     "hit": "stat >= floor(line)+1 in a game",
@@ -65,9 +65,9 @@
             3
           ],
           "position": "D",
-          "odds": 110,
-          "odds_display": "+110",
-          "sportsbook": "Fanatics",
+          "odds": 102,
+          "odds_display": "+102",
+          "sportsbook": "Caesars",
           "on_graphic": true
         },
         {
