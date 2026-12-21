@@ -4,7 +4,7 @@
   "week": {
     "label": "2026-12-21",
     "slate_date": "2026-12-21",
-    "generated_at_et": "2026-12-21T12:31:20-05:00"
+    "generated_at_et": "2026-12-21T18:35:50-05:00"
   },
   "method": {
     "hit": "stat >= floor(line)+1 in a game",
@@ -65,9 +65,9 @@
             1
           ],
           "position": "D",
-          "odds": -175,
-          "odds_display": "-175",
-          "sportsbook": "Hard Rock",
+          "odds": -185,
+          "odds_display": "-185",
+          "sportsbook": "BetMGM",
           "on_graphic": true
         },
         {
@@ -165,8 +165,8 @@
             2
           ],
           "position": "C",
-          "odds": -160,
-          "odds_display": "-160",
+          "odds": -185,
+          "odds_display": "-185",
           "sportsbook": "BetMGM",
           "on_graphic": true
         },
@@ -215,9 +215,9 @@
             5
           ],
           "position": "C",
-          "odds": -115,
-          "odds_display": "-115",
-          "sportsbook": "DraftKings",
+          "odds": -114,
+          "odds_display": "-114",
+          "sportsbook": "FanDuel",
           "on_graphic": true
         },
         {
@@ -265,9 +265,9 @@
             0
           ],
           "position": "D",
-          "odds": -140,
-          "odds_display": "-140",
-          "sportsbook": "Fanatics",
+          "odds": -137,
+          "odds_display": "-137",
+          "sportsbook": "Caesars",
           "on_graphic": true
         },
         {
@@ -315,9 +315,9 @@
             2
           ],
           "position": "D",
-          "odds": -120,
-          "odds_display": "-120",
-          "sportsbook": "BetMGM",
+          "odds": -140,
+          "odds_display": "-140",
+          "sportsbook": "Caesars",
           "on_graphic": true
         },
         {
@@ -365,8 +365,8 @@
             1
           ],
           "position": "C",
-          "odds": -175,
-          "odds_display": "-175",
+          "odds": -190,
+          "odds_display": "-190",
           "sportsbook": "BetMGM",
           "on_graphic": true
         },
@@ -465,8 +465,8 @@
             2
           ],
           "position": "C",
-          "odds": -145,
-          "odds_display": "-145",
+          "odds": -140,
+          "odds_display": "-140",
           "sportsbook": "Hard Rock",
           "on_graphic": true
         }
