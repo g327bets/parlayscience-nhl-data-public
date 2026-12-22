@@ -4,7 +4,7 @@
   "week": {
     "label": "2026-12-22",
     "slate_date": "2026-12-22",
-    "generated_at_et": "2026-12-22T09:03:04-05:00"
+    "generated_at_et": "2026-12-22T15:26:35-05:00"
   },
   "method": {
     "hit": "stat >= floor(line)+1 in a game",
@@ -18,7 +18,7 @@
     {
       "key": "hit_rates",
       "label": "NHL Hit Rates",
-      "picks_shown": 9,
+      "picks_shown": 8,
       "picks": [
         {
           "player_id": "8486103",
@@ -65,9 +65,9 @@
             1
           ],
           "position": "L",
-          "odds": -145,
-          "odds_display": "-145",
-          "sportsbook": "Hard Rock",
+          "odds": -165,
+          "odds_display": "-165",
+          "sportsbook": "BetMGM",
           "on_graphic": true
         },
         {
@@ -215,59 +215,9 @@
             2
           ],
           "position": "L",
-          "odds": -135,
-          "odds_display": "-135",
-          "sportsbook": "BetMGM",
-          "on_graphic": true
-        },
-        {
-          "player_id": "8479987",
-          "player_name": "Morgan Geekie",
-          "first_name": "MORGAN",
-          "last_name": "GEEKIE",
-          "headshot_url": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8479987.png",
-          "team": "BOS",
-          "opponent": "@ NYI",
-          "kickoff": "2026-12-23T00:00:00.000Z",
-          "stat": "shots",
-          "prop_label": "SHOTS",
-          "line": 1.5,
-          "label_threshold": 2,
-          "line_display": "2+",
-          "side": "over",
-          "hits": 14,
-          "of": 16,
-          "hit_display": "14/16",
-          "streak": 7,
-          "last5_hits": 5,
-          "last10_hits": 8,
-          "season_hits": 22,
-          "season_games": 36,
-          "vs_opponent": "2/3",
-          "avg_last10": 3.0,
-          "last5_values": [
-            3,
-            4,
-            6,
-            3,
-            2
-          ],
-          "last10_values": [
-            1,
-            3,
-            1,
-            3,
-            4,
-            3,
-            4,
-            6,
-            3,
-            2
-          ],
-          "position": "C",
-          "odds": -190,
-          "odds_display": "-190",
-          "sportsbook": "Hard Rock",
+          "odds": -140,
+          "odds_display": "-140",
+          "sportsbook": "FanDuel",
           "on_graphic": true
         },
         {
@@ -415,9 +365,9 @@
             1
           ],
           "position": "C",
-          "odds": -150,
-          "odds_display": "-150",
-          "sportsbook": "BetMGM",
+          "odds": -155,
+          "odds_display": "-155",
+          "sportsbook": "DraftKings",
           "on_graphic": true
         },
         {
@@ -465,9 +415,9 @@
             1
           ],
           "position": "L",
-          "odds": -135,
-          "odds_display": "-135",
-          "sportsbook": "DraftKings",
+          "odds": -137,
+          "odds_display": "-137",
+          "sportsbook": "Caesars",
           "on_graphic": true
         }
       ]
