@@ -4,7 +4,7 @@
   "week": {
     "label": "2026-12-22",
     "slate_date": "2026-12-22",
-    "generated_at_et": "2026-12-22T15:26:35-05:00"
+    "generated_at_et": "2026-12-22T20:25:18-05:00"
   },
   "method": {
     "hit": "stat >= floor(line)+1 in a game",
@@ -65,58 +65,8 @@
             1
           ],
           "position": "L",
-          "odds": -165,
-          "odds_display": "-165",
-          "sportsbook": "BetMGM",
-          "on_graphic": true
-        },
-        {
-          "player_id": "8482175",
-          "player_name": "JJ Peterka",
-          "first_name": "JJ",
-          "last_name": "PETERKA",
-          "headshot_url": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8482175.png",
-          "team": "BOS",
-          "opponent": "@ NYI",
-          "kickoff": "2026-12-23T00:00:00.000Z",
-          "stat": "shots",
-          "prop_label": "SHOTS",
-          "line": 1.5,
-          "label_threshold": 2,
-          "line_display": "2+",
-          "side": "over",
-          "hits": 11,
-          "of": 12,
-          "hit_display": "11/12",
-          "streak": 8,
-          "last5_hits": 5,
-          "last10_hits": 9,
-          "season_hits": 25,
-          "season_games": 36,
-          "vs_opponent": "1/2",
-          "avg_last10": 2.4,
-          "last5_values": [
-            2,
-            4,
-            2,
-            3,
-            3
-          ],
-          "last10_values": [
-            2,
-            1,
-            3,
-            2,
-            2,
-            2,
-            4,
-            2,
-            3,
-            3
-          ],
-          "position": "R",
-          "odds": -190,
-          "odds_display": "-190",
+          "odds": -175,
+          "odds_display": "-175",
           "sportsbook": "DraftKings",
           "on_graphic": true
         },
@@ -271,6 +221,56 @@
           "on_graphic": true
         },
         {
+          "player_id": "8479705",
+          "player_name": "Jeffrey Viel",
+          "first_name": "JEFFREY",
+          "last_name": "VIEL",
+          "headshot_url": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8479705.png",
+          "team": "TBL",
+          "opponent": "vs STL",
+          "kickoff": "2026-12-23T00:00:00.000Z",
+          "stat": "shots",
+          "prop_label": "SHOTS",
+          "line": 0.5,
+          "label_threshold": 1,
+          "line_display": "1+",
+          "side": "over",
+          "hits": 10,
+          "of": 12,
+          "hit_display": "10/12",
+          "streak": 8,
+          "last5_hits": 5,
+          "last10_hits": 8,
+          "season_hits": 22,
+          "season_games": 33,
+          "vs_opponent": "2/3",
+          "avg_last10": 1.1,
+          "last5_values": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "last10_values": [
+            0,
+            0,
+            2,
+            3,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "position": "L",
+          "odds": -215,
+          "odds_display": "-215",
+          "sportsbook": "DraftKings",
+          "on_graphic": true
+        },
+        {
           "player_id": "8480018",
           "player_name": "Nick Suzuki",
           "first_name": "NICK",
@@ -315,9 +315,9 @@
             2
           ],
           "position": "C",
-          "odds": -200,
-          "odds_display": "-200",
-          "sportsbook": "BetMGM",
+          "odds": -230,
+          "odds_display": "-230",
+          "sportsbook": "DraftKings",
           "on_graphic": true
         },
         {
@@ -365,9 +365,9 @@
             1
           ],
           "position": "C",
-          "odds": -155,
-          "odds_display": "-155",
-          "sportsbook": "DraftKings",
+          "odds": -165,
+          "odds_display": "-165",
+          "sportsbook": "BetMGM",
           "on_graphic": true
         },
         {
@@ -415,9 +415,9 @@
             1
           ],
           "position": "L",
-          "odds": -137,
-          "odds_display": "-137",
-          "sportsbook": "Caesars",
+          "odds": -140,
+          "odds_display": "-140",
+          "sportsbook": "DraftKings",
           "on_graphic": true
         }
       ]
