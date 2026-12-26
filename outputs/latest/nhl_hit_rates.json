@@ -4,7 +4,7 @@
   "week": {
     "label": "2026-12-26",
     "slate_date": "2026-12-26",
-    "generated_at_et": "2026-12-26T13:06:36-05:00"
+    "generated_at_et": "2026-12-26T16:51:25-05:00"
   },
   "method": {
     "hit": "stat >= floor(line)+1 in a game",
@@ -18,8 +18,58 @@
     {
       "key": "hit_rates",
       "label": "NHL Hit Rates",
-      "picks_shown": 7,
+      "picks_shown": 9,
       "picks": [
+        {
+          "player_id": "8484801",
+          "player_name": "Macklin Celebrini",
+          "first_name": "MACKLIN",
+          "last_name": "CELEBRINI",
+          "headshot_url": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484801.png",
+          "team": "SJS",
+          "opponent": "vs VGK",
+          "kickoff": "2026-12-27T03:00:00.000Z",
+          "stat": "points",
+          "prop_label": "POINT",
+          "line": 0.5,
+          "label_threshold": 1,
+          "line_display": "1+",
+          "side": "over",
+          "hits": 13,
+          "of": 13,
+          "hit_display": "13/13",
+          "streak": 13,
+          "last5_hits": 5,
+          "last10_hits": 10,
+          "season_hits": 29,
+          "season_games": 38,
+          "vs_opponent": "4/6",
+          "avg_last10": 1.8,
+          "last5_values": [
+            3,
+            2,
+            1,
+            1,
+            2
+          ],
+          "last10_values": [
+            2,
+            1,
+            2,
+            3,
+            1,
+            3,
+            2,
+            1,
+            1,
+            2
+          ],
+          "position": "C",
+          "odds": -250,
+          "odds_display": "-250",
+          "sportsbook": "BetMGM",
+          "on_graphic": true
+        },
         {
           "player_id": "8474590",
           "player_name": "John Carlson",
@@ -68,6 +118,56 @@
           "odds": -165,
           "odds_display": "-165",
           "sportsbook": "BetMGM",
+          "on_graphic": true
+        },
+        {
+          "player_id": "8486103",
+          "player_name": "Ivar Stenberg",
+          "first_name": "IVAR",
+          "last_name": "STENBERG",
+          "headshot_url": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8486103.png",
+          "team": "SJS",
+          "opponent": "vs VGK",
+          "kickoff": "2026-12-27T03:00:00.000Z",
+          "stat": "points",
+          "prop_label": "POINT",
+          "line": 0.5,
+          "label_threshold": 1,
+          "line_display": "1+",
+          "side": "over",
+          "hits": 12,
+          "of": 12,
+          "hit_display": "12/12",
+          "streak": 12,
+          "last5_hits": 5,
+          "last10_hits": 10,
+          "season_hits": 24,
+          "season_games": 39,
+          "vs_opponent": "2/2",
+          "avg_last10": 1.4,
+          "last5_values": [
+            1,
+            2,
+            2,
+            2,
+            1
+          ],
+          "last10_values": [
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            1
+          ],
+          "position": "L",
+          "odds": -145,
+          "odds_display": "-145",
+          "sportsbook": "DraftKings",
           "on_graphic": true
         },
         {
@@ -265,8 +365,8 @@
             1
           ],
           "position": "D",
-          "odds": -250,
-          "odds_display": "-250",
+          "odds": -235,
+          "odds_display": "-235",
           "sportsbook": "BetMGM",
           "on_graphic": true
         },
@@ -315,9 +415,9 @@
             2
           ],
           "position": "C",
-          "odds": -130,
-          "odds_display": "-130",
-          "sportsbook": "Hard Rock",
+          "odds": -140,
+          "odds_display": "-140",
+          "sportsbook": "DraftKings",
           "on_graphic": true
         },
         {
