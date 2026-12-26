@@ -4,7 +4,7 @@
   "week": {
     "label": "2026-12-26",
     "slate_date": "2026-12-26",
-    "generated_at_et": "2026-12-26T12:10:09-05:00"
+    "generated_at_et": "2026-12-26T13:06:36-05:00"
   },
   "method": {
     "hit": "stat >= floor(line)+1 in a game",
@@ -165,9 +165,9 @@
             2
           ],
           "position": "D",
-          "odds": -170,
-          "odds_display": "-170",
-          "sportsbook": "Hard Rock",
+          "odds": -175,
+          "odds_display": "-175",
+          "sportsbook": "BetMGM",
           "on_graphic": true
         },
         {
