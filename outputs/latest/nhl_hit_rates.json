@@ -4,7 +4,7 @@
   "week": {
     "label": "2026-12-26",
     "slate_date": "2026-12-26",
-    "generated_at_et": "2026-12-26T16:51:25-05:00"
+    "generated_at_et": "2026-12-26T20:30:46-05:00"
   },
   "method": {
     "hit": "stat >= floor(line)+1 in a game",
@@ -18,7 +18,7 @@
     {
       "key": "hit_rates",
       "label": "NHL Hit Rates",
-      "picks_shown": 9,
+      "picks_shown": 8,
       "picks": [
         {
           "player_id": "8484801",
@@ -215,8 +215,8 @@
             2
           ],
           "position": "R",
-          "odds": -175,
-          "odds_display": "-175",
+          "odds": -190,
+          "odds_display": "-190",
           "sportsbook": "Hard Rock",
           "on_graphic": true
         },
@@ -315,59 +315,9 @@
             1
           ],
           "position": "C",
-          "odds": -155,
-          "odds_display": "-155",
-          "sportsbook": "BetMGM",
-          "on_graphic": true
-        },
-        {
-          "player_id": "8480800",
-          "player_name": "Quinn Hughes",
-          "first_name": "QUINN",
-          "last_name": "HUGHES",
-          "headshot_url": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8480800.png",
-          "team": "MIN",
-          "opponent": "vs WPG",
-          "kickoff": "2026-12-27T00:00:00.000Z",
-          "stat": "points",
-          "prop_label": "POINT",
-          "line": 0.5,
-          "label_threshold": 1,
-          "line_display": "1+",
-          "side": "over",
-          "hits": 20,
-          "of": 22,
-          "hit_display": "20/22",
-          "streak": 5,
-          "last5_hits": 5,
-          "last10_hits": 8,
-          "season_hits": 29,
-          "season_games": 33,
-          "vs_opponent": "4/5",
-          "avg_last10": 1.0,
-          "last5_values": [
-            1,
-            1,
-            1,
-            2,
-            1
-          ],
-          "last10_values": [
-            2,
-            1,
-            1,
-            0,
-            0,
-            1,
-            1,
-            1,
-            2,
-            1
-          ],
-          "position": "D",
-          "odds": -235,
-          "odds_display": "-235",
-          "sportsbook": "BetMGM",
+          "odds": -175,
+          "odds_display": "-175",
+          "sportsbook": "Hard Rock",
           "on_graphic": true
         },
         {
@@ -465,8 +415,8 @@
             3
           ],
           "position": "D",
-          "odds": -138,
-          "odds_display": "-138",
+          "odds": -135,
+          "odds_display": "-135",
           "sportsbook": "FanDuel",
           "on_graphic": true
         }
