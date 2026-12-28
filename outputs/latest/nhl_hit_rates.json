@@ -4,7 +4,7 @@
   "week": {
     "label": "2026-12-27",
     "slate_date": "2026-12-27",
-    "generated_at_et": "2026-12-27T17:53:15-05:00"
+    "generated_at_et": "2026-12-27T21:52:18-05:00"
   },
   "method": {
     "hit": "stat >= floor(line)+1 in a game",
@@ -18,7 +18,7 @@
     {
       "key": "hit_rates",
       "label": "NHL Hit Rates",
-      "picks_shown": 5,
+      "picks_shown": 6,
       "picks": [
         {
           "player_id": "8482175",
@@ -68,6 +68,56 @@
           "odds": -195,
           "odds_display": "-195",
           "sportsbook": "Hard Rock",
+          "on_graphic": true
+        },
+        {
+          "player_id": "8485366",
+          "player_name": "Matthew Schaefer",
+          "first_name": "MATTHEW",
+          "last_name": "SCHAEFER",
+          "headshot_url": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8485366.png",
+          "team": "NYI",
+          "opponent": "vs OTT",
+          "kickoff": "2026-12-28T00:00:00.000Z",
+          "stat": "shots",
+          "prop_label": "SHOTS",
+          "line": 2.5,
+          "label_threshold": 3,
+          "line_display": "3+",
+          "side": "over",
+          "hits": 10,
+          "of": 10,
+          "hit_display": "10/10",
+          "streak": 10,
+          "last5_hits": 5,
+          "last10_hits": 10,
+          "season_hits": 24,
+          "season_games": 38,
+          "vs_opponent": "3/4",
+          "avg_last10": 4.5,
+          "last5_values": [
+            4,
+            5,
+            4,
+            7,
+            3
+          ],
+          "last10_values": [
+            6,
+            5,
+            3,
+            5,
+            3,
+            4,
+            5,
+            4,
+            7,
+            3
+          ],
+          "position": "D",
+          "odds": -165,
+          "odds_display": "-165",
+          "sportsbook": "DraftKings",
           "on_graphic": true
         },
         {
@@ -215,8 +265,8 @@
             4
           ],
           "position": "R",
-          "odds": -135,
-          "odds_display": "-135",
+          "odds": -125,
+          "odds_display": "-125",
           "sportsbook": "FanDuel",
           "on_graphic": true
         },
@@ -265,8 +315,8 @@
             1
           ],
           "position": "C",
-          "odds": 205,
-          "odds_display": "+205",
+          "odds": 220,
+          "odds_display": "+220",
           "sportsbook": "DraftKings",
           "on_graphic": true
         }
