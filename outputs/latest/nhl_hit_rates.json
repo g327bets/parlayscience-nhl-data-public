@@ -4,7 +4,7 @@
   "week": {
     "label": "2026-12-28",
     "slate_date": "2026-12-28",
-    "generated_at_et": "2026-12-28T11:42:05-05:00"
+    "generated_at_et": "2026-12-28T20:06:43-05:00"
   },
   "method": {
     "hit": "stat >= floor(line)+1 in a game",
@@ -65,9 +65,9 @@
             5
           ],
           "position": "D",
-          "odds": -176,
-          "odds_display": "-176",
-          "sportsbook": "Caesars",
+          "odds": -150,
+          "odds_display": "-150",
+          "sportsbook": "DraftKings",
           "on_graphic": true
         },
         {
@@ -115,9 +115,9 @@
             1
           ],
           "position": "L",
-          "odds": -140,
-          "odds_display": "-140",
-          "sportsbook": "Hard Rock",
+          "odds": -145,
+          "odds_display": "-145",
+          "sportsbook": "DraftKings",
           "on_graphic": true
         },
         {
@@ -165,8 +165,8 @@
             1
           ],
           "position": "D",
-          "odds": -160,
-          "odds_display": "-160",
+          "odds": -175,
+          "odds_display": "-175",
           "sportsbook": "Hard Rock",
           "on_graphic": true
         },
@@ -215,9 +215,9 @@
             1
           ],
           "position": "C",
-          "odds": -185,
-          "odds_display": "-185",
-          "sportsbook": "BetMGM",
+          "odds": -205,
+          "odds_display": "-205",
+          "sportsbook": "DraftKings",
           "on_graphic": true
         },
         {
@@ -315,9 +315,9 @@
             5
           ],
           "position": "D",
-          "odds": -150,
-          "odds_display": "-150",
-          "sportsbook": "BetMGM",
+          "odds": -178,
+          "odds_display": "-178",
+          "sportsbook": "FanDuel",
           "on_graphic": true
         },
         {
@@ -365,8 +365,8 @@
             1
           ],
           "position": "C",
-          "odds": -145,
-          "odds_display": "-145",
+          "odds": -155,
+          "odds_display": "-155",
           "sportsbook": "DraftKings",
           "on_graphic": true
         },
@@ -415,9 +415,9 @@
             1
           ],
           "position": "D",
-          "odds": -225,
-          "odds_display": "-225",
-          "sportsbook": "BetMGM",
+          "odds": -245,
+          "odds_display": "-245",
+          "sportsbook": "DraftKings",
           "on_graphic": true
         },
         {
@@ -467,7 +467,7 @@
           "position": "R",
           "odds": -210,
           "odds_display": "-210",
-          "sportsbook": "BetMGM",
+          "sportsbook": "DraftKings",
           "on_graphic": true
         }
       ]
