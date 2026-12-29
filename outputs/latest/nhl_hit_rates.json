@@ -4,7 +4,7 @@
   "week": {
     "label": "2026-12-29",
     "slate_date": "2026-12-29",
-    "generated_at_et": "2026-12-29T10:02:27-05:00"
+    "generated_at_et": "2026-12-29T13:20:53-05:00"
   },
   "method": {
     "hit": "stat >= floor(line)+1 in a game",
@@ -71,56 +71,6 @@
           "on_graphic": true
         },
         {
-          "player_id": "8478178",
-          "player_name": "Darren Raddysh",
-          "first_name": "DARREN",
-          "last_name": "RADDYSH",
-          "headshot_url": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8478178.png",
-          "team": "TOR",
-          "opponent": "@ ANA",
-          "kickoff": "2026-12-30T03:00:00.000Z",
-          "stat": "shots",
-          "prop_label": "SHOTS",
-          "line": 1.5,
-          "label_threshold": 2,
-          "line_display": "2+",
-          "side": "over",
-          "hits": 17,
-          "of": 18,
-          "hit_display": "17/18",
-          "streak": 7,
-          "last5_hits": 5,
-          "last10_hits": 9,
-          "season_hits": 32,
-          "season_games": 40,
-          "vs_opponent": "2/2",
-          "avg_last10": 2.6,
-          "last5_values": [
-            2,
-            6,
-            2,
-            3,
-            3
-          ],
-          "last10_values": [
-            2,
-            3,
-            1,
-            2,
-            2,
-            2,
-            6,
-            2,
-            3,
-            3
-          ],
-          "position": "D",
-          "odds": -195,
-          "odds_display": "-195",
-          "sportsbook": "Hard Rock",
-          "on_graphic": true
-        },
-        {
           "player_id": "8475754",
           "player_name": "Brock Nelson",
           "first_name": "BROCK",
@@ -165,9 +115,9 @@
             2
           ],
           "position": "C",
-          "odds": -200,
-          "odds_display": "-200",
-          "sportsbook": "BetMGM",
+          "odds": -190,
+          "odds_display": "-190",
+          "sportsbook": "Hard Rock",
           "on_graphic": true
         },
         {
@@ -215,8 +165,8 @@
             2
           ],
           "position": "C",
-          "odds": -185,
-          "odds_display": "-185",
+          "odds": -195,
+          "odds_display": "-195",
           "sportsbook": "DraftKings",
           "on_graphic": true
         },
@@ -265,9 +215,9 @@
             2
           ],
           "position": "C",
-          "odds": -200,
-          "odds_display": "-200",
-          "sportsbook": "Fanatics",
+          "odds": -190,
+          "odds_display": "-190",
+          "sportsbook": "DraftKings",
           "on_graphic": true
         },
         {
@@ -317,7 +267,7 @@
           "position": "D",
           "odds": -120,
           "odds_display": "-120",
-          "sportsbook": "BetMGM",
+          "sportsbook": "DraftKings",
           "on_graphic": true
         },
         {
@@ -415,9 +365,9 @@
             1
           ],
           "position": "C",
-          "odds": 125,
-          "odds_display": "+125",
-          "sportsbook": "BetMGM",
+          "odds": 150,
+          "odds_display": "+150",
+          "sportsbook": "DraftKings",
           "on_graphic": true
         },
         {
@@ -465,8 +415,58 @@
             2
           ],
           "position": "L",
-          "odds": -155,
-          "odds_display": "-155",
+          "odds": -150,
+          "odds_display": "-150",
+          "sportsbook": "BetMGM",
+          "on_graphic": true
+        },
+        {
+          "player_id": "8482665",
+          "player_name": "Matty Beniers",
+          "first_name": "MATTY",
+          "last_name": "BENIERS",
+          "headshot_url": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8482665.png",
+          "team": "SEA",
+          "opponent": "vs PHI",
+          "kickoff": "2026-12-30T02:40:00.000Z",
+          "stat": "shots",
+          "prop_label": "SHOTS",
+          "line": 1.5,
+          "label_threshold": 2,
+          "line_display": "2+",
+          "side": "over",
+          "hits": 12,
+          "of": 15,
+          "hit_display": "12/15",
+          "streak": 5,
+          "last5_hits": 5,
+          "last10_hits": 8,
+          "season_hits": 20,
+          "season_games": 36,
+          "vs_opponent": "1/3",
+          "avg_last10": 2.0,
+          "last5_values": [
+            2,
+            3,
+            2,
+            2,
+            3
+          ],
+          "last10_values": [
+            3,
+            2,
+            2,
+            0,
+            1,
+            2,
+            3,
+            2,
+            2,
+            3
+          ],
+          "position": "C",
+          "odds": -140,
+          "odds_display": "-140",
           "sportsbook": "BetMGM",
           "on_graphic": true
         }
