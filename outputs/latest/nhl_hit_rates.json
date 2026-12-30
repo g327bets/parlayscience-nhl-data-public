@@ -4,7 +4,7 @@
   "week": {
     "label": "2026-12-29",
     "slate_date": "2026-12-29",
-    "generated_at_et": "2026-12-29T16:50:57-05:00"
+    "generated_at_et": "2026-12-29T21:42:43-05:00"
   },
   "method": {
     "hit": "stat >= floor(line)+1 in a game",
@@ -18,7 +18,7 @@
     {
       "key": "hit_rates",
       "label": "NHL Hit Rates",
-      "picks_shown": 8,
+      "picks_shown": 9,
       "picks": [
         {
           "player_id": "8484227",
@@ -65,8 +65,8 @@
             1
           ],
           "position": "C",
-          "odds": -145,
-          "odds_display": "-145",
+          "odds": -175,
+          "odds_display": "-175",
           "sportsbook": "DraftKings",
           "on_graphic": true
         },
@@ -115,9 +115,59 @@
             2
           ],
           "position": "C",
-          "odds": -175,
-          "odds_display": "-175",
-          "sportsbook": "BetMGM",
+          "odds": -185,
+          "odds_display": "-185",
+          "sportsbook": "Hard Rock",
+          "on_graphic": true
+        },
+        {
+          "player_id": "8482116",
+          "player_name": "Tim Stutzle",
+          "first_name": "TIM",
+          "last_name": "STUTZLE",
+          "headshot_url": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8482116.png",
+          "team": "OTT",
+          "opponent": "vs DAL",
+          "kickoff": "2026-12-30T00:00:00.000Z",
+          "stat": "shots",
+          "prop_label": "SHOTS",
+          "line": 1.5,
+          "label_threshold": 2,
+          "line_display": "2+",
+          "side": "over",
+          "hits": 10,
+          "of": 11,
+          "hit_display": "10/11",
+          "streak": 7,
+          "last5_hits": 5,
+          "last10_hits": 9,
+          "season_hits": 26,
+          "season_games": 39,
+          "vs_opponent": "1/2",
+          "avg_last10": 2.2,
+          "last5_values": [
+            3,
+            3,
+            3,
+            2,
+            2
+          ],
+          "last10_values": [
+            2,
+            2,
+            0,
+            3,
+            2,
+            3,
+            3,
+            3,
+            2,
+            2
+          ],
+          "position": "C",
+          "odds": -190,
+          "odds_display": "-190",
+          "sportsbook": "Fanatics",
           "on_graphic": true
         },
         {
@@ -165,9 +215,9 @@
             2
           ],
           "position": "C",
-          "odds": -180,
-          "odds_display": "-180",
-          "sportsbook": "Fanatics",
+          "odds": -190,
+          "odds_display": "-190",
+          "sportsbook": "DraftKings",
           "on_graphic": true
         },
         {
@@ -215,8 +265,8 @@
             6
           ],
           "position": "D",
-          "odds": -120,
-          "odds_display": "-120",
+          "odds": -105,
+          "odds_display": "-105",
           "sportsbook": "DraftKings",
           "on_graphic": true
         },
@@ -265,9 +315,9 @@
             1
           ],
           "position": "D",
-          "odds": -175,
-          "odds_display": "-175",
-          "sportsbook": "BetMGM",
+          "odds": -195,
+          "odds_display": "-195",
+          "sportsbook": "DraftKings",
           "on_graphic": true
         },
         {
@@ -365,8 +415,8 @@
             2
           ],
           "position": "L",
-          "odds": -160,
-          "odds_display": "-160",
+          "odds": -165,
+          "odds_display": "-165",
           "sportsbook": "DraftKings",
           "on_graphic": true
         },
