@@ -4,7 +4,7 @@
   "week": {
     "label": "2026-12-31",
     "slate_date": "2026-12-31",
-    "generated_at_et": "2026-12-31T09:34:21-05:00"
+    "generated_at_et": "2026-12-31T10:50:26-05:00"
   },
   "method": {
     "hit": "stat >= floor(line)+1 in a game",
@@ -18,7 +18,7 @@
     {
       "key": "hit_rates",
       "label": "NHL Hit Rates",
-      "picks_shown": 8,
+      "picks_shown": 9,
       "picks": [
         {
           "player_id": "8475754",
@@ -315,8 +315,8 @@
             1
           ],
           "position": "D",
-          "odds": -175,
-          "odds_display": "-175",
+          "odds": -170,
+          "odds_display": "-170",
           "sportsbook": "DraftKings",
           "on_graphic": true
         },
@@ -368,6 +368,56 @@
           "odds": -135,
           "odds_display": "-135",
           "sportsbook": "DraftKings",
+          "on_graphic": true
+        },
+        {
+          "player_id": "8481656",
+          "player_name": "Aliaksei Protas",
+          "first_name": "ALIAKSEI",
+          "last_name": "PROTAS",
+          "headshot_url": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8481656.png",
+          "team": "WSH",
+          "opponent": "@ CBJ",
+          "kickoff": "2026-12-31T19:00:00.000Z",
+          "stat": "shots",
+          "prop_label": "SHOTS",
+          "line": 1.5,
+          "label_threshold": 2,
+          "line_display": "2+",
+          "side": "over",
+          "hits": 16,
+          "of": 20,
+          "hit_display": "16/20",
+          "streak": 8,
+          "last5_hits": 5,
+          "last10_hits": 8,
+          "season_hits": 21,
+          "season_games": 37,
+          "vs_opponent": "4/5",
+          "avg_last10": 2.7,
+          "last5_values": [
+            3,
+            4,
+            4,
+            4,
+            3
+          ],
+          "last10_values": [
+            0,
+            0,
+            4,
+            2,
+            3,
+            3,
+            4,
+            4,
+            4,
+            3
+          ],
+          "position": "L",
+          "odds": -140,
+          "odds_display": "-140",
+          "sportsbook": "Hard Rock",
           "on_graphic": true
         },
         {
