@@ -4,7 +4,7 @@
   "week": {
     "label": "2027-01-01",
     "slate_date": "2027-01-01",
-    "generated_at_et": "2027-01-01T10:57:14-05:00"
+    "generated_at_et": "2027-01-01T13:58:12-05:00"
   },
   "method": {
     "hit": "stat >= floor(line)+1 in a game",
@@ -65,9 +65,9 @@
             1
           ],
           "position": "C",
-          "odds": -165,
-          "odds_display": "-165",
-          "sportsbook": "DraftKings",
+          "odds": -185,
+          "odds_display": "-185",
+          "sportsbook": "BetMGM",
           "on_graphic": true
         },
         {
@@ -115,9 +115,9 @@
             1
           ],
           "position": "C",
-          "odds": -155,
-          "odds_display": "-155",
-          "sportsbook": "BetMGM",
+          "odds": -160,
+          "odds_display": "-160",
+          "sportsbook": "Hard Rock",
           "on_graphic": true
         },
         {
@@ -167,7 +167,7 @@
           "position": "D",
           "odds": -135,
           "odds_display": "-135",
-          "sportsbook": "BetMGM",
+          "sportsbook": "DraftKings",
           "on_graphic": true
         },
         {
@@ -267,7 +267,7 @@
           "position": "C",
           "odds": -190,
           "odds_display": "-190",
-          "sportsbook": "DraftKings",
+          "sportsbook": "Fanatics",
           "on_graphic": true
         },
         {
@@ -315,8 +315,8 @@
             1
           ],
           "position": "C",
-          "odds": -155,
-          "odds_display": "-155",
+          "odds": -175,
+          "odds_display": "-175",
           "sportsbook": "BetMGM",
           "on_graphic": true
         },
@@ -365,9 +365,9 @@
             2
           ],
           "position": "C",
-          "odds": -178,
-          "odds_display": "-178",
-          "sportsbook": "FanDuel",
+          "odds": -170,
+          "odds_display": "-170",
+          "sportsbook": "Fanatics",
           "on_graphic": true
         }
       ]
