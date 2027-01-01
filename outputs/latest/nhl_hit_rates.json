@@ -4,7 +4,7 @@
   "week": {
     "label": "2027-01-01",
     "slate_date": "2027-01-01",
-    "generated_at_et": "2027-01-01T09:58:45-05:00"
+    "generated_at_et": "2027-01-01T10:57:14-05:00"
   },
   "method": {
     "hit": "stat >= floor(line)+1 in a game",
@@ -265,9 +265,9 @@
             4
           ],
           "position": "C",
-          "odds": -185,
-          "odds_display": "-185",
-          "sportsbook": "Fanatics",
+          "odds": -190,
+          "odds_display": "-190",
+          "sportsbook": "DraftKings",
           "on_graphic": true
         },
         {
@@ -365,9 +365,9 @@
             2
           ],
           "position": "C",
-          "odds": -175,
-          "odds_display": "-175",
-          "sportsbook": "DraftKings",
+          "odds": -178,
+          "odds_display": "-178",
+          "sportsbook": "FanDuel",
           "on_graphic": true
         }
       ]
