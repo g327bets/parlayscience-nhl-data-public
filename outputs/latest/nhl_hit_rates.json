@@ -4,7 +4,7 @@
   "week": {
     "label": "2026-12-31",
     "slate_date": "2026-12-31",
-    "generated_at_et": "2026-12-31T16:25:28-05:00"
+    "generated_at_et": "2026-12-31T21:45:10-05:00"
   },
   "method": {
     "hit": "stat >= floor(line)+1 in a game",
@@ -265,9 +265,9 @@
             1
           ],
           "position": "L",
-          "odds": -125,
-          "odds_display": "-125",
-          "sportsbook": "BetMGM",
+          "odds": -130,
+          "odds_display": "-130",
+          "sportsbook": "DraftKings",
           "on_graphic": true
         },
         {
@@ -365,8 +365,8 @@
             2
           ],
           "position": "C",
-          "odds": -220,
-          "odds_display": "-220",
+          "odds": -230,
+          "odds_display": "-230",
           "sportsbook": "Hard Rock",
           "on_graphic": true
         },
@@ -415,9 +415,9 @@
             4
           ],
           "position": "D",
-          "odds": 130,
-          "odds_display": "+130",
-          "sportsbook": "BetMGM",
+          "odds": 140,
+          "odds_display": "+140",
+          "sportsbook": "DraftKings",
           "on_graphic": true
         },
         {
@@ -467,7 +467,7 @@
           "position": "D",
           "odds": -190,
           "odds_display": "-190",
-          "sportsbook": "Caesars",
+          "sportsbook": "Hard Rock",
           "on_graphic": true
         }
       ]
