@@ -4,7 +4,7 @@
   "week": {
     "label": "2027-01-01",
     "slate_date": "2027-01-01",
-    "generated_at_et": "2027-01-01T13:58:12-05:00"
+    "generated_at_et": "2027-01-01T16:42:20-05:00"
   },
   "method": {
     "hit": "stat >= floor(line)+1 in a game",
@@ -18,7 +18,7 @@
     {
       "key": "hit_rates",
       "label": "NHL Hit Rates",
-      "picks_shown": 7,
+      "picks_shown": 6,
       "picks": [
         {
           "player_id": "8477493",
@@ -65,9 +65,9 @@
             1
           ],
           "position": "C",
-          "odds": -185,
-          "odds_display": "-185",
-          "sportsbook": "BetMGM",
+          "odds": -190,
+          "odds_display": "-190",
+          "sportsbook": "DraftKings",
           "on_graphic": true
         },
         {
@@ -117,7 +117,7 @@
           "position": "C",
           "odds": -160,
           "odds_display": "-160",
-          "sportsbook": "Hard Rock",
+          "sportsbook": "DraftKings",
           "on_graphic": true
         },
         {
@@ -165,8 +165,8 @@
             3
           ],
           "position": "D",
-          "odds": -135,
-          "odds_display": "-135",
+          "odds": -140,
+          "odds_display": "-140",
           "sportsbook": "DraftKings",
           "on_graphic": true
         },
@@ -221,56 +221,6 @@
           "on_graphic": true
         },
         {
-          "player_id": "8477935",
-          "player_name": "Sam Bennett",
-          "first_name": "SAM",
-          "last_name": "BENNETT",
-          "headshot_url": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8477935.png",
-          "team": "FLA",
-          "opponent": "@ NSH",
-          "kickoff": "2027-01-01T19:00:00.000Z",
-          "stat": "shots",
-          "prop_label": "SHOTS",
-          "line": 1.5,
-          "label_threshold": 2,
-          "line_display": "2+",
-          "side": "over",
-          "hits": 11,
-          "of": 13,
-          "hit_display": "11/13",
-          "streak": 5,
-          "last5_hits": 5,
-          "last10_hits": 8,
-          "season_hits": 27,
-          "season_games": 40,
-          "vs_opponent": "3/3",
-          "avg_last10": 2.5,
-          "last5_values": [
-            2,
-            6,
-            2,
-            3,
-            4
-          ],
-          "last10_values": [
-            3,
-            2,
-            0,
-            3,
-            0,
-            2,
-            6,
-            2,
-            3,
-            4
-          ],
-          "position": "C",
-          "odds": -190,
-          "odds_display": "-190",
-          "sportsbook": "Fanatics",
-          "on_graphic": true
-        },
-        {
           "player_id": "8477933",
           "player_name": "Sam Reinhart",
           "first_name": "SAM",
@@ -315,9 +265,9 @@
             1
           ],
           "position": "C",
-          "odds": -175,
-          "odds_display": "-175",
-          "sportsbook": "BetMGM",
+          "odds": -195,
+          "odds_display": "-195",
+          "sportsbook": "DraftKings",
           "on_graphic": true
         },
         {
@@ -365,9 +315,9 @@
             2
           ],
           "position": "C",
-          "odds": -170,
-          "odds_display": "-170",
-          "sportsbook": "Fanatics",
+          "odds": -180,
+          "odds_display": "-180",
+          "sportsbook": "DraftKings",
           "on_graphic": true
         }
       ]
